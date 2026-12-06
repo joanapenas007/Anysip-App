@@ -1,0 +1,6 @@
+{
+  "name": "anysip",
+  "description": "Encontra smoothies, matcha, cafés e cocktails a partir dos ingredientes que tens em casa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
